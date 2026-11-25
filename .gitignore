@@ -9,3 +9,7 @@ test-results
 !.env.example
 supabase/.temp/
 /local-data/
+
+# 本地工具与临时素材，不进入仓库
+.img2threejs/
+.workbuddy-ai/

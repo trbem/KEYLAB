@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1280px; height: 640px; overflow: hidden; font-family: "Segoe UI", "Microsoft YaHei", sans-serif; background: #0b0d18; color: #f5f5fa; position: relative; }
+  .glow { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .5; }
+  .g1 { width: 560px; height: 560px; left: -160px; top: -200px; background: #3b2a6e; }
+  .g2 { width: 620px; height: 620px; right: -180px; bottom: -260px; background: #241d4d; }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px); background-size: 44px 44px; }
+  .wrap { position: relative; display: flex; height: 100%; padding: 64px 72px; gap: 48px; align-items: center; }
+  .copy { flex: 0 0 460px; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 34px; }
+  .mark { width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(135deg, #9d70ff, #6d4fd8); display: grid; place-items: center; font-weight: 900; font-size: 30px; color: #fff; box-shadow: 0 8px 30px #9d70ff55; }
+  .brand b { font-size: 30px; letter-spacing: 2px; }
+  h1 { font-size: 58px; line-height: 1.18; letter-spacing: -1px; font-weight: 800; }
+  h1 em { font-style: normal; color: #a98bff; }
+  p.sub { margin-top: 22px; font-size: 19px; color: #a7adc4; line-height: 1.7; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .tag { border: 1px solid #3a3560; background: #171a2e; color: #cfc6f2; font-size: 14px; padding: 8px 14px; border-radius: 999px; }
+  .art { flex: 1; position: relative; height: 100%; }
+  .frame { position: absolute; right: -30px; top: 50%; transform: translateY(-50%) perspective(1400px) rotateY(-9deg) rotateX(3deg); width: 700px; border-radius: 16px; border: 1px solid #3d3768; box-shadow: 0 40px 90px #000000aa, 0 0 70px #9d70ff2e; overflow: hidden; }
+  .frame img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+  <div class="glow g1"></div><div class="glow g2"></div><div class="grid"></div>
+  <div class="wrap">
+    <div class="copy">
+      <div class="brand"><span class="mark">K</span><b>KEYLAB</b></div>
+      <h1>打造属于你的<br/><em>机械键盘</em></h1>
+      <p class="sub">浏览器里的 3D 键盘组装工作室<br/>拆解 · 换装 · 逐键设计 · 兼容性检测</p>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">React Three Fiber</span><span class="tag">TypeScript</span><span class="tag">Supabase</span></div>
+    </div>
+    <div class="art"><div class="frame"><img src="../screenshots/builder-exploded.png"/></div></div>
+  </div>
+</body>
+</html>
