@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { defaultsFor, byId, templateId, keyColor } from '@/data/catalog';
+import { defaultsFor, byId, slots, templateId, keyColor } from '@/data/catalog';
 import { getLayout, defaultDesign } from '@/data/layouts';
 import { check } from '@/lib/compatibility';
 import { readDocument, writeDocument } from '@/lib/storage';
@@ -9,7 +9,7 @@ import { Build, KeyDesign, KeyDesigns, Profile, Selection, Slot } from '@/lib/ty
 const DRAFT='keylab-draft-v1', BUILDS='keylab-builds-v1', CART='keylab-cart-v1';
 function read<T>(key:string,fallback:T):T{try{const v=localStorage.getItem(key);return v?JSON.parse(v) as T:fallback}catch{return fallback}}
 function save(key:string,value:unknown){try{localStorage.setItem(key,JSON.stringify(value));return true}catch{return false}}
-function validSelection(value:unknown):Selection{if(!value||typeof value!=='object')return defaultsFor(templateId);const result:Selection={};for(const [slot,id] of Object.entries(value)){if(typeof id!=='string'||!['case','case_foam','switch_pad','pcb','plate_foam','plate','switches','stabilizers','keycaps'].includes(slot))continue;const p=byId(id);if(!p||p.slot===slot)result[slot as Slot]=id}return result}
+export function validSelection(value:unknown):Selection{if(!value||typeof value!=='object')return defaultsFor(templateId);const result:Selection={};for(const [slot,id] of Object.entries(value)){if(typeof id!=='string'||!slots.includes(slot as Slot))continue;const p=byId(id);if(p&&p.slot===slot)result[slot as Slot]=id}return result}
 type Snapshot={templateId:string;selected:Selection;offers:Partial<Record<Slot,string>>;designs:KeyDesigns;profile:Profile};
 type State={templateId:string;selected:Selection;offers:Partial<Record<Slot,string>>;slot:Slot;view:'exploded'|'assembled';explosionFactor:number;hidden:Slot[];hydrated:boolean;message:string;cart:string[];dragSlot:Slot|null;designs:KeyDesigns;selectedKey:string|null;profile:Profile;pendingInstall:{slot:Slot;id:string}|null;
  hydrate:()=>Promise<void>;selectSlot:(slot:Slot)=>void;install:(slot:Slot,id:string)=>void;resolveInstall:(choice:'keep'|'reset'|'cancel')=>void;remove:()=>void;resetSlot:()=>void;reset:()=>void;toggleView:()=>void;setExplosion:(n:number)=>void;toggleLayer:(slot:Slot)=>void;showAll:()=>void;setOffer:(slot:Slot,id:string)=>void;persist:()=>void;load:(build:Build)=>void;addCart:(id:string)=>void;removeCart:(id:string)=>void;clearCart:()=>void;setMessage:(s:string)=>void;setDragSlot:(s:Slot|null)=>void;setLayout:(id:string)=>void;selectKey:(id:string|null)=>void;updateKey:(changes:Partial<KeyDesign>)=>void;resetKey:()=>void;setProfile:(p:Profile)=>void};

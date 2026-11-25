@@ -18,7 +18,7 @@ test('组装、购买和本地方案',async({page})=>{
 test('四类配件拖拽到真实 3D 槽位，并阻止不兼容配件',async({page})=>{
  test.setTimeout(90000);await page.goto('/builder');await expect(page.locator('canvas')).toBeVisible({timeout:20000});await page.waitForTimeout(1500);
  await dragPart(page,'键帽','石墨键帽套装','keycaps');await dragPart(page,'定位板','铝合金定位板','plate');await dragPart(page,'PCB 主板','75% 热插拔 PCB · 暗色','pcb');await dragPart(page,'外壳','月光银铝合金外壳','case');
- await page.getByRole('button',{name:'选择不匹配外壳 · 演示冲突'}).click();await expect(page.getByRole('status')).toContainText('不匹配');await expect(page.getByRole('heading',{name:'月光银铝合金外壳'})).toBeVisible();
+ await expect(page.getByRole('button',{name:'选择不匹配外壳 · 演示冲突'})).toBeDisabled();await expect(page.locator('.option').filter({hasText:'不匹配外壳 · 演示冲突'}).locator('.product-compat')).toContainText('不兼容');await expect(page.getByRole('heading',{name:'月光银铝合金外壳'})).toBeVisible();
 });
 test('损坏的本地数据与窄屏',async({page})=>{await page.setViewportSize({width:390,height:844});await page.goto('/');await page.evaluate(()=>{localStorage.setItem('keylab-draft-v1','{bad');localStorage.setItem('keylab-cart-v1','{}')});await page.goto('/builder');await expect(page.getByText('组装预览')).toBeVisible();await expect(page.getByRole('button',{name:'查看清单 ↗'})).toBeVisible();const toggle=page.getByRole('button',{name:'配件与键帽设计 −'});await toggle.click();await expect(page.getByRole('button',{name:'配件与键帽设计 +'})).toHaveAttribute('aria-expanded','false');});
 test('WebGL 不可用时仍能选择配件',async({page})=>{
