@@ -14,11 +14,14 @@ await page.addInitScript(() => {
 
 async function shot(name) { await page.screenshot({ path: `docs/screenshots/${name}.png` }); console.log('saved', name); }
 
-// 1. 首页（合体状态更整洁）
+// 1. 首页（默认合体）与拆解演示态
 await page.goto('http://localhost:3000/');
 await page.locator('.home-canvas canvas').waitFor({ timeout: 30000 });
 await page.waitForTimeout(3500);
 await shot('home');
+await page.getByRole('button', { name: /观看演示/ }).click();
+await page.waitForTimeout(3000);
+await shot('home-exploded');
 
 // 2. 工作台爆炸视图
 await page.goto('http://localhost:3000/builder');

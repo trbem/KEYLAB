@@ -13,3 +13,10 @@ supabase/.temp/
 # 本地工具与临时素材，不进入仓库
 .img2threejs/
 .workbuddy-ai/
+
+# 首页 3D 导出产物（开发期）
+/tools/
+
+# 本地运行日志与个人材料（不进入仓库）
+/logs/
+/output/
