@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "isDemoTraitData": true,
+  "note": "这是推荐用的属性映射表，不是商品规格真相。所有取值只能由 part 自身字段（name/material/color/foamThickness）推导，禁止补写未采集的规格（如具体压力克数、触发键程、实测噪声）。目录中每个派生的 layout 变体继承其基础件的属性。",
+  "scales": {
+    "feel": ["linear", "tactile", "clicky"],
+    "forceBand": ["light", "medium", "heavy"],
+    "sound": ["silent", "quiet", "soft", "neutral", "crisp", "loud"],
+    "flex": ["low", "medium", "high"],
+    "dampening": ["low", "medium", "high"]
+  },
+  "derivation": {
+    "feel": "仅取自零件名称中的“线性/段落/clicky”字样。",
+    "forceBand": "仅取自零件名称中的“轻压力/重压力”相对描述，不映射为克数。",
+    "sound": "材质声学倾向的经验值（铝合金=清脆、PC/POM=柔和、硅胶/泡棉=安静），属演示级经验值，需实测替换。",
+    "flex": "定位板材质经验值：PC/POM=高，FR4=中，铝合金=低。",
+    "dampening": "填充棉层由 material + foamThickness 推导：硅胶>泡棉；厚度 4mm 起为高但触发 warning。",
+    "colorTone": "取自 part.color 的明度/饱和度归类，用于外观偏好，不代表任何画质或工艺结论。"
+  },
+  "traits": {
+    "case-navy": { "sound": "crisp", "flex": "low", "colorTone": "deep-blue" },
+    "case-cream": { "sound": "crisp", "flex": "low", "colorTone": "warm-light" },
+    "case-lavender": { "sound": "crisp", "flex": "low", "colorTone": "violet" },
+    "case-black": { "sound": "crisp", "flex": "low", "colorTone": "black" },
+    "case-silver": { "sound": "crisp", "flex": "low", "colorTone": "cool-light" },
+    "case-bad": {},
+
+    "foam-case-dense": { "sound": "quiet", "dampening": "medium" },
+    "foam-case-silicone": { "sound": "silent", "dampening": "high" },
+    "foam-case": { "sound": "quiet", "dampening": "high" },
+    "foam-case-soft": { "sound": "soft", "dampening": "medium" },
+
+    "pad-thin": { "sound": "neutral", "dampening": "low" },
+    "pad-soft": { "sound": "soft", "dampening": "medium" },
+    "pad-silicone": { "sound": "quiet", "dampening": "medium" },
+    "pad-poron": { "sound": "silent", "dampening": "high" },
+
+    "pcb-main": {},
+    "pcb-wired": {},
+    "pcb-compact": {},
+    "pcb-alt": {},
+
+    "plate-pc": { "sound": "soft", "flex": "high" },
+    "plate-pom": { "sound": "soft", "flex": "high" },
+    "plate-fr4": { "sound": "neutral", "flex": "medium" },
+    "plate-al": { "sound": "crisp", "flex": "low" },
+
+    "switch-soft": { "feel": "linear", "forceBand": "light", "sound": "quiet" },
+    "switch-linear": { "feel": "linear", "forceBand": "medium", "sound": "neutral" },
+    "switch-tactile": { "feel": "tactile", "forceBand": "medium", "sound": "neutral" },
+    "switch-firm": { "feel": "tactile", "forceBand": "heavy", "sound": "loud" },
+
+    "stabilizer-main": {},
+    "stabilizer-smoke": {},
+    "stabilizer-white": {},
+    "stabilizer-alt": {},
+
+    "keycap-ivory": { "sound": "neutral", "colorTone": "warm-light" },
+    "keycap-dark": { "sound": "neutral", "colorTone": "graphite" },
+    "keycap-lavender": { "sound": "neutral", "colorTone": "violet" },
+    "keycap-sand": { "sound": "neutral", "colorTone": "sand" },
+    "keycap-unknown": {}
+  },
+  "missingTraits": [
+    "stabilizers 与 pcb 的声学/手感贡献无可靠数据，一律留空，不参与打分。",
+    "keycap profile 高度在本目录中不存在（仅真实 Profile 字段为 OEM/Cherry/SA/DSA/XDA 且存于 Build，不在 Part 上）。",
+    "没有任何零件的压力克数、行程、噪声 dB 实测值，故 forceBand 只能是名称相对量级。"
+  ]
+}
