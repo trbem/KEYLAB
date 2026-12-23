@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11111c">
+  <meta name="description" content="认识 KEYLAB：一间为游戏玩家和键盘爱好者打造的 3D 键盘设计工作室。">
+  <title>KEYLAB — 造一把自己的键盘</title>
+  <style>
+    :root{color-scheme:dark;--bg:#11111c;--panel:#1b1a2c;--text:#f4f0fb;--muted:#aaa2b9;--purple:#c6a2ff;--line:#373044}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Microsoft YaHei","PingFang SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid #e5d4ff;outline-offset:5px}svg{display:block;max-width:100%}.wrap{width:min(1200px,calc(100% - 80px));margin:auto}.site-header{height:82px;border-bottom:1px solid #ffffff10}.header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:30px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:850;letter-spacing:.04em}.brand-mark{display:grid;place-items:center;width:33px;height:33px;border-radius:9px;background:#b68af5;color:#171121;font-size:21px;font-weight:900}.nav{display:flex;align-items:center;gap:32px;color:#bab2c7;font-size:13px}.nav a:hover,.footer a:hover{color:var(--purple)}.nav-link{border:1px solid #635476;border-radius:7px;padding:10px 15px;color:#eee4fa!important}.hero{position:relative;overflow:hidden;border-bottom:1px solid #ffffff0d}.hero:before{content:"";position:absolute;width:600px;height:600px;top:-160px;right:3%;background:radial-gradient(circle,#693da236 0,transparent 68%);pointer-events:none}.hero-grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;min-height:600px;gap:30px;padding:76px 0 60px}.eyebrow{display:flex;align-items:center;gap:10px;color:#c4a0f7;font-size:11px;font-weight:750;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:26px;height:1px;background:#a579dc}.hero h1{font-size:clamp(50px,5.5vw,78px);line-height:1.12;letter-spacing:-.055em;margin:26px 0}.hero h1 span{color:#c8a5ff}.hero-copy>p{max-width:440px;margin:0;color:#b4adbf;font-size:16px;line-height:1.9}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:34px}.button{display:inline-flex;align-items:center;justify-content:center;gap:24px;background:#c6a2ff;color:#191225;padding:15px 20px;border-radius:7px;font-size:13px;font-weight:800}.button:hover{background:#dcc6ff}.text-link{font-size:13px;color:#d0c5dc}.text-link span{color:#bf97f5;margin-left:8px}.hero-note{display:flex;align-items:center;gap:10px;margin-top:54px;color:#898195;font-size:11px;letter-spacing:.04em}.hero-note:before{content:"";width:6px;height:6px;border-radius:50%;background:#b790f3;box-shadow:0 0 12px #b790f3}.hero-art{position:relative;min-width:0}.visual-frame{position:relative;min-height:420px;display:grid;place-items:center;border:1px solid #a785ce29;border-radius:20px;background:radial-gradient(ellipse at 51% 55%,#57407570,transparent 60%),linear-gradient(145deg,#211b31,#171522 75%);overflow:hidden}.visual-frame:before,.visual-frame:after{content:"";position:absolute;border:1px solid #b99be228;border-radius:50%;width:370px;height:370px}.visual-frame:after{width:290px;height:290px}.visual-frame svg{position:relative;z-index:1;width:94%;filter:drop-shadow(0 30px 27px #08050dcc)}.art-top,.art-bottom{position:absolute;z-index:2;font-size:10px;letter-spacing:.12em;color:#b4a5c5}.art-top{top:24px;left:25px}.art-bottom{bottom:23px;right:25px}.art-top b{color:#d2b4ff;font-weight:700}.art-caption{margin:12px 2px 0;text-align:right;font-size:11px;color:#7f788c}.section{padding:105px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:38px}.section-head h2,.closing h2{margin:18px 0 0;font-size:clamp(32px,3.5vw,47px);line-height:1.2;letter-spacing:-.04em}.section-head>p{max-width:360px;margin:0;color:var(--muted);line-height:1.8;font-size:14px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{min-height:230px;padding:27px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#201d30,#191825)}.feature-number{display:flex;justify-content:space-between;align-items:center;color:#9484a6;font-size:10px;letter-spacing:.1em}.feature-icon{display:grid;place-items:center;width:39px;height:39px;border:1px solid #68517e;border-radius:10px;color:#d2b4ff;font-size:21px}.feature h3{margin:30px 0 11px;font-size:17px}.feature p{margin:0;color:#a9a0b4;font-size:13px;line-height:1.8}.feature-wide{grid-column:span 2;min-height:205px}.feature-wide h3{margin-top:23px}.feature-last{min-height:205px}.feature-last h3{margin-top:23px}.process-section{background:#171622;border-top:1px solid #ffffff0c;border-bottom:1px solid #ffffff0c}.process{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid #51445f}.step{position:relative;padding:30px 25px 0 0}.step:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:#c19bf5}.step-number{color:#a989d1;font-size:11px;letter-spacing:.14em}.step h3{margin:20px 0 10px;font-size:16px}.step p{max-width:230px;color:#a9a1b5;font-size:13px;line-height:1.8;margin:0}.future-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:start}.future-copy h2{margin:20px 0;font-size:clamp(32px,3.5vw,46px);line-height:1.3;letter-spacing:-.04em}.future-copy p{max-width:440px;color:#aaa2b6;font-size:14px;line-height:1.9}.future-list{border-top:1px solid var(--line)}.future-item{display:flex;gap:22px;padding:25px 0;border-bottom:1px solid var(--line)}.future-item>span{color:#b594dc;font-size:11px;letter-spacing:.1em;padding-top:4px}.future-item h3{font-size:16px;margin:0 0 8px}.future-item p{color:#a59cad;font-size:13px;line-height:1.7;margin:0}.closing{padding:0 0 90px}.closing-box{display:flex;align-items:center;justify-content:space-between;gap:35px;padding:45px 48px;border:1px solid #6b4d85;border-radius:16px;background:radial-gradient(circle at 90% 0,#5d3e7d80,transparent 44%),#211b30}.closing h2{font-size:32px}.closing p{margin:12px 0 0;color:#b7a9c2;font-size:13px;line-height:1.8}.footer{border-top:1px solid #ffffff12;padding:28px 0 35px;color:#8f879b;font-size:11px;line-height:1.8}.footer-inner{display:flex;align-items:start;justify-content:space-between;gap:25px}.footer strong{color:#d6c8e4;letter-spacing:.08em}.footer p{margin:6px 0 0}.footer a{white-space:nowrap}
+    @media(max-width:850px){.wrap{width:min(100% - 48px,1200px)}.hero-grid{grid-template-columns:1fr;gap:48px;padding:70px 0 55px}.hero-copy>p{max-width:560px}.hero-note{margin-top:30px}.visual-frame{min-height:380px}.features{grid-template-columns:repeat(2,1fr)}.feature-wide{grid-column:span 1}.process{grid-template-columns:repeat(2,1fr);row-gap:35px}.future-grid{gap:35px}.section{padding:80px 0}}
+    @media(max-width:560px){.wrap{width:calc(100% - 36px)}.site-header{height:auto;min-height:70px}.header-inner{padding:17px 0;align-items:flex-start;gap:15px}.brand{font-size:17px}.brand-mark{width:29px;height:29px;font-size:18px}.nav{gap:14px;flex-wrap:wrap;justify-content:flex-end;font-size:12px;padding-top:7px}.nav-link{display:none}.hero-grid{padding:58px 0 45px;gap:35px}.hero h1{font-size:49px}.hero-copy>p{font-size:14px}.visual-frame{min-height:265px}.visual-frame:before{width:240px;height:240px}.visual-frame:after{width:190px;height:190px}.art-top,.art-bottom{font-size:9px}.art-top{top:16px;left:16px}.art-bottom{right:16px;bottom:16px}.section{padding:65px 0}.section-head{display:block}.section-head>p{margin-top:18px}.features{grid-template-columns:1fr}.feature,.feature-wide,.feature-last{min-height:0;padding:23px}.feature h3,.feature-wide h3,.feature-last h3{margin-top:22px}.process{grid-template-columns:1fr 1fr;column-gap:15px}.step{padding-right:0}.future-grid{grid-template-columns:1fr;gap:24px}.closing{padding-bottom:65px}.closing-box{padding:30px 25px;display:block}.closing h2{font-size:27px}.closing .button{margin-top:24px}.footer-inner{display:block}.footer a{display:inline-block;margin-top:16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="KEYLAB，返回页面顶部"><span class="brand-mark" aria-hidden="true">K</span>KEYLAB</a>
+      <nav class="nav" aria-label="页面导航"><a href="#features">核心体验</a><a href="#process">设计流程</a><a href="#future">项目展望</a><a class="nav-link" href="#about">了解 KEYLAB ↗</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">A WORKSPACE FOR YOUR IDEAS</div>
+          <h1>你的键盘，<br><span>由你定义。</span></h1>
+          <p>从一颗键帽，到一整把键盘。KEYLAB 把想象变成看得见的设计，让每一次搭配都更有把握。</p>
+          <div class="actions"><a class="button" href="#features">探索核心体验 <span aria-hidden="true">↗</span></a><a class="text-link" href="#process">看看如何设计 <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-note">为游戏玩家与键盘爱好者打造</div>
+        </div>
+        <div class="hero-art">
+          <div class="visual-frame">
+            <div class="art-top"><b>KEYLAB</b> / CREATIVE WORKSPACE</div>
+            <svg viewBox="0 0 650 380" role="img" aria-labelledby="keyboard-title keyboard-desc" xmlns="http://www.w3.org/2000/svg">
+              <title id="keyboard-title">紫色机械键盘宣传插画</title><desc id="keyboard-desc">倾斜展示的紫色键盘和几层分离的结构示意。</desc>
+              <defs><linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8066a5"/><stop offset="1" stop-color="#4e3b6b"/></linearGradient><linearGradient id="key" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2e9ff"/><stop offset="1" stop-color="#c7b5dd"/></linearGradient><linearGradient id="accentkey" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c9a6fa"/><stop offset="1" stop-color="#9271bd"/></linearGradient><pattern id="keys" width="42" height="39" patternUnits="userSpaceOnUse"><rect x="3" y="3" width="34" height="31" rx="4" fill="#51425f"/><rect x="3" y="1" width="34" height="29" rx="4" fill="url(#key)"/><path d="M10 8h5" stroke="#8b779b" stroke-width="2" stroke-linecap="round"/></pattern></defs>
+              <g transform="translate(52 62) rotate(-13 270 140) skewX(-8)">
+                <rect x="24" y="150" width="520" height="155" rx="20" fill="#251b35" opacity=".65"/>
+                <rect x="30" y="138" width="510" height="143" rx="15" fill="#55416d" stroke="#a38abd" stroke-width="2"/>
+                <rect x="40" y="128" width="490" height="135" rx="12" fill="#30243f" stroke="#b298cd" stroke-width="2"/>
+                <path d="M63 117h443" stroke="#d0b3ed" stroke-width="2" stroke-dasharray="5 8" opacity=".45"/>
+                <rect x="21" y="39" width="528" height="155" rx="16" fill="#443352"/>
+                <rect x="21" y="30" width="528" height="155" rx="16" fill="url(#case)" stroke="#c5a9dd" stroke-width="2"/>
+                <rect x="32" y="40" width="506" height="135" rx="8" fill="#352a44"/>
+                <rect x="38" y="45" width="495" height="122" rx="3" fill="url(#keys)"/>
+                <rect x="42" y="46" width="34" height="29" rx="4" fill="url(#accentkey)"/><rect x="462" y="46" width="34" height="29" rx="4" fill="url(#accentkey)"/><rect x="290" y="124" width="118" height="29" rx="4" fill="url(#accentkey)"/><path d="M53 55h7M473 55h7" stroke="#665078" stroke-width="2" stroke-linecap="round"/>
+              </g>
+              <circle cx="555" cy="61" r="3" fill="#d9c1ff"/><path d="M564 61h34M581 44v34" stroke="#a584c6" opacity=".6"/><circle cx="76" cy="285" r="3" fill="#d9c1ff"/>
+            </svg>
+            <div class="art-bottom">DESIGN / EXPLORE / CREATE</div>
+          </div>
+          <p class="art-caption">概念插画 · 实际项目提供可交互的 3D 工作台</p>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">THE EXPERIENCE</div><h2>灵感，有了动手的地方。</h2></div><p>从外观到结构，把复杂的选择放进一个清晰、直观的工作空间。</p></div>
+        <div class="features">
+          <article class="feature"><div class="feature-number"><span>01 / EXPLORE</span><span class="feature-icon" aria-hidden="true">◇</span></div><h3>交互式 3D 组装</h3><p>旋转、缩放，切换合体与爆炸视图。选择零件，或将配件拖到对应的安装槽位。</p></article>
+          <article class="feature"><div class="feature-number"><span>02 / PERSONALIZE</span><span class="feature-icon" aria-hidden="true">✳</span></div><h3>逐键设计外观</h3><p>在键帽工坊调整颜色、图例与贴图，让键盘的每个细节都更贴近你的风格。</p></article>
+          <article class="feature"><div class="feature-number"><span>03 / CHECK</span><span class="feature-icon" aria-hidden="true">✓</span></div><h3>兼容性检查</h3><p>搭配时查看兼容状态。不兼容的零件会被阻止安装，无法验证的信息也会明确提示。</p></article>
+          <article class="feature feature-wide"><div class="feature-number"><span>04 / PLAN</span><span class="feature-icon" aria-hidden="true">▤</span></div><h3>整理方案与购买清单</h3><p>查看配置和价格汇总，保存或导出方案，让下一次回来时可以继续完善自己的设计。</p></article>
+          <article class="feature feature-last"><div class="feature-number"><span>05 / CHOOSE</span><span class="feature-icon" aria-hidden="true">⌨</span></div><h3>四种演示配列</h3><p>从紧凑的 60%、75% 到 TKL 和全尺寸，找到适合自己桌面的起点。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section process-section" id="process">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">HOW IT WORKS</div><h2>从想法，到你的方案。</h2></div><p>不必一次确定所有细节。边尝试、边调整，慢慢找到喜欢的组合。</p></div>
+        <div class="process">
+          <article class="step"><span class="step-number">STEP 01</span><h3>选择配列</h3><p>从演示模板出发，确定键盘的尺寸与布局。</p></article>
+          <article class="step"><span class="step-number">STEP 02</span><h3>搭配零件</h3><p>在 3D 工作台中选择外观与内部配件，观察组合效果。</p></article>
+          <article class="step"><span class="step-number">STEP 03</span><h3>检查与调整</h3><p>查看兼容性提示和价格汇总，继续完善你的设计。</p></article>
+          <article class="step"><span class="step-number">STEP 04</span><h3>保存方案</h3><p>保存或导出配置，留住灵感，也方便日后继续编辑。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="future">
+      <div class="wrap future-grid">
+        <div class="future-copy"><div class="eyebrow">WHAT'S NEXT</div><h2>不止于一把键盘。<br>探索更多外设灵感。</h2><p>KEYLAB 从键盘 DIY 出发，也在探索更完整的外设选择与分享体验。以下是项目的发展方向，具体能力以实际推出情况为准。</p></div>
+        <div class="future-list">
+          <article class="future-item"><span>01</span><div><h3>键鼠耳机搭配</h3><p>围绕整个桌面，发现更适合自己的外设组合。</p></div></article>
+          <article class="future-item"><span>02</span><div><h3>职业选手方案</h3><p>探索选手的外设选择，并关注资料来源与核验时间。</p></div></article>
+          <article class="future-item"><span>03</span><div><h3>图文社区</h3><p>分享设计、交流灵感，让好点子被更多人看见。</p></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="closing"><div class="wrap"><div class="closing-box"><div><div class="eyebrow">MADE FOR YOUR SETUP</div><h2>从喜欢的感觉开始。</h2><p>每一种搭配，都是你与桌面相处的方式。</p></div><a class="button" href="#top">回到顶部 <span aria-hidden="true">↑</span></a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><div><strong>KEYLAB</strong><p>项目宣传页面。项目中的商品、品牌、商家及价格默认使用演示数据，不代表真实在售商品。</p></div><a href="#about">关于项目 ↑</a></div></footer>
+</body>
+</html>

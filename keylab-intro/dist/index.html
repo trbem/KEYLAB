@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#E7EAEB">
+  <meta name="description" content="KEYLAB 是面向玩家的键盘外观 DIY 与外设搭配项目：探索结构、逐键外观、兼容性检查与本地配置清单。">
+  <title>KEYLAB — 你的键盘，由你定义。</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要内容</a>
+
+  <header class="site-header" aria-label="网站页头">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="KEYLAB，返回页首">KEYLAB<span class="wordmark-dot" aria-hidden="true"></span></a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="#design">设计</a>
+        <a href="#features">功能</a>
+        <a href="#process">流程</a>
+        <a href="#project">项目</a>
+      </nav>
+      <a class="github-link header-github" href="https://github.com/trbem/KEYLAB" target="_blank" rel="noopener noreferrer">
+        <span>GitHub</span>
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+          <path d="M4 12 12 4M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="sr-only">（在新标签页打开）</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero-carousel" id="top" aria-roledescription="carousel" aria-label="KEYLAB 产品概念展示">
+      <h2 class="sr-only">KEYLAB 产品概念轮播</h2>
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <article class="carousel-slide is-active" data-slide aria-roledescription="slide" aria-label="第 1 张，共 3 张：自由定义">
+            <video class="slide-media" muted loop playsinline preload="metadata" poster="./assets/hero-wide.webp" aria-label="键盘整体外观概念渲染视频" tabindex="-1">
+              <source src="./assets/hero-wide.webm" type="video/webm">
+            </video>
+            <div class="media-shade" aria-hidden="true"></div>
+            <div class="media-note">概念渲染 / 非真实商品</div>
+            <div class="slide-layout page-grid">
+              <div class="slide-copy hero-copy">
+                <p class="eyebrow">KEYLAB / 键盘外观 DIY</p>
+                <h1>你的键盘，<br>由你定义。</h1>
+                <p class="hero-intro">从结构到每一枚键帽，把想法变成看得见、可调整的键盘方案。KEYLAB 让外观探索与配置整理发生在同一个清晰的工作流程里。</p>
+                <a class="text-link" href="#design">探索设计 <span aria-hidden="true">↘</span></a>
+              </div>
+              <p class="slide-index" aria-hidden="true">01 / FORM</p>
+            </div>
+            <p class="media-status" data-media-status role="status" hidden>视频暂无法播放，仍可查看概念图；轮播导航不受影响。</p>
+          </article>
+
+          <article class="carousel-slide" data-slide aria-roledescription="slide" aria-label="第 2 张，共 3 张：理解结构" aria-hidden="true" inert>
+            <video class="slide-media" muted loop playsinline preload="none" poster="./assets/hero-exploded.webp" aria-label="键盘零件分解与组装概念渲染视频" tabindex="-1">
+              <source src="./assets/hero-exploded.webm" type="video/webm">
+            </video>
+            <div class="media-shade" aria-hidden="true"></div>
+            <div class="media-note">概念渲染 / 非真实商品</div>
+            <div class="slide-layout page-grid">
+              <div class="slide-copy">
+                <p class="eyebrow">02 / STRUCTURE</p>
+                <h2>看见结构，<br>理解每一次组装。</h2>
+                <p>在可交互的三维视图里拆解、旋转与观察零件关系，让选择不再停留于一张平面图片。</p>
+                <a class="text-link" href="#process">查看组装流程 <span aria-hidden="true">↘</span></a>
+              </div>
+              <p class="slide-index" aria-hidden="true">02 / ASSEMBLY</p>
+            </div>
+            <p class="media-status" data-media-status role="status" hidden>视频暂无法播放，仍可查看概念图；轮播导航不受影响。</p>
+          </article>
+
+          <article class="carousel-slide" data-slide aria-roledescription="slide" aria-label="第 3 张，共 3 张：完善细节" aria-hidden="true" inert>
+            <video class="slide-media" muted loop playsinline preload="none" poster="./assets/hero-detail.webp" aria-label="键帽与外壳细节概念渲染视频" tabindex="-1">
+              <source src="./assets/hero-detail.webm" type="video/webm">
+            </video>
+            <div class="media-shade" aria-hidden="true"></div>
+            <div class="media-note">概念渲染 / 非真实商品</div>
+            <div class="slide-layout page-grid">
+              <div class="slide-copy">
+                <p class="eyebrow">03 / DETAIL</p>
+                <h2>逐键调整，<br>让细节成为表达。</h2>
+                <p>从配色到键帽外观，逐一比较每个选择，再将兼容信息、配置清单与灵感保存在你的方案中。</p>
+                <a class="text-link" href="#features">了解真实能力 <span aria-hidden="true">↘</span></a>
+              </div>
+              <p class="slide-index" aria-hidden="true">03 / CUSTOMIZE</p>
+            </div>
+            <p class="media-status" data-media-status role="status" hidden>视频暂无法播放，仍可查看概念图；轮播导航不受影响。</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="carousel-controls page-grid" aria-label="轮播控制">
+        <div class="slide-count" aria-hidden="true"><span data-current-slide>01</span><span class="count-rule"></span><span>03</span></div>
+        <div class="pagination" role="group" aria-label="选择轮播幻灯片">
+          <button class="pagination-button" type="button" data-slide-to="0" aria-label="显示第 1 张：自由定义" aria-current="true"><span>01</span></button>
+          <button class="pagination-button" type="button" data-slide-to="1" aria-label="显示第 2 张：理解结构" aria-current="false" tabindex="-1"><span>02</span></button>
+          <button class="pagination-button" type="button" data-slide-to="2" aria-label="显示第 3 张：完善细节" aria-current="false" tabindex="-1"><span>03</span></button>
+        </div>
+        <div class="playback-control">
+          <button class="control-button autoplay-button" type="button" data-autoplay aria-pressed="false" aria-label="暂停自动轮播">
+            <svg class="pause-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 3v10M11 3v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <svg class="play-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m5 3 8 5-8 5Z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span data-autoplay-label>暂停自动轮播</span>
+          </button>
+        </div>
+        <div class="arrow-controls">
+          <button class="control-button icon-button" type="button" data-previous aria-label="上一张幻灯片">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m15 5-7 7 7 7M8 12h12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button class="control-button icon-button" type="button" data-next aria-label="下一张幻灯片">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7M16 12H4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
+        <p class="carousel-hint">方向键切换 · 横向滑动浏览</p>
+      </div>
+    </section>
+
+    <section class="intro-section section-space" id="design" aria-labelledby="design-title">
+      <div class="page-grid">
+        <div class="section-marker reveal"><span>01</span><span>项目介绍</span></div>
+        <div class="intro-heading reveal">
+          <p class="eyebrow">DESIGN WITH INTENT</p>
+          <h2 id="design-title">不是选一把键盘，<br>而是建立你的选择。</h2>
+        </div>
+        <div class="intro-body reveal">
+          <p class="lead">KEYLAB 是一个面向游戏玩家的外设选择与分享平台，以机械键盘的三维外观 DIY 为起点。</p>
+          <p>它把结构展示、零件搭配、兼容信息与购买清单整理到同一条路径中。你可以先探索，再调整；先理解每个选择，再决定自己的方案。</p>
+          <p class="small-note">这是一个持续构建中的独立项目。本页面用于介绍产品方向，所展示的三维画面均为概念表达。</p>
+        </div>
+        <div class="intro-coordinate reveal" aria-hidden="true">
+          <span>FORM</span><span>FUNCTION</span><span>PERSONAL</span>
+          <svg viewBox="0 0 120 120" width="120" height="120" focusable="false"><path d="M0 60h120M60 0v120" stroke="currentColor" stroke-width="1"/><rect x="29" y="29" width="62" height="62" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section section-space" id="features" aria-labelledby="features-title">
+      <div class="page-grid">
+        <div class="section-marker reveal"><span>02</span><span>真实能力</span></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">BUILT AROUND THE WORKFLOW</p>
+          <h2 id="features-title">从探索到方案，<br>每一步都有依据。</h2>
+        </div>
+        <p class="section-aside reveal">四项核心能力围绕键盘外观 DIY 组织，数据逻辑与界面分离，让每次选择清晰可见。</p>
+
+        <ol class="feature-list">
+          <li class="feature-item reveal">
+            <div class="feature-number" aria-hidden="true">01</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" focusable="false"><path d="m24 5 16 9-16 9L8 14l16-9ZM8 23l16 9 16-9M8 32l16 9 16-9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3>3D 拆解组装</h3>
+            <p>在真正可交互的三维画布中旋转、缩放，切换合体与爆炸视图，观察外壳、定位板、PCB 与键帽的结构关系。</p>
+          </li>
+          <li class="feature-item reveal">
+            <div class="feature-number" aria-hidden="true">02</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28"/><path d="M12 17h5v5h-5zM22 17h5v5h-5zM32 17h5v5h-5zM12 27h5v5h-5zM22 27h15v5H22z"/></g></svg>
+            </div>
+            <h3>逐键外观</h3>
+            <p>从整案配色深入到单颗键帽，替换对应槽位并即时查看外观变化。每一次调整都有明确位置，不是任意堆叠。</p>
+          </li>
+          <li class="feature-item reveal">
+            <div class="feature-number" aria-hidden="true">03</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="18"/><path d="m15 24 6 6 12-13"/></g></svg>
+            </div>
+            <h3>兼容性检查</h3>
+            <p>安装前检查零件与模板的关系。明确区分兼容、不兼容、警告和未验证；不确定的信息不会被默认当作兼容。</p>
+          </li>
+          <li class="feature-item reveal">
+            <div class="feature-number" aria-hidden="true">04</div>
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6h24v36H12zM18 15h12M18 23h12M18 31h7"/></g></svg>
+            </div>
+            <h3>配置清单与本地保存</h3>
+            <p>汇总当前配置与价格信息，生成清楚的购买清单，并将方案保存在本地。没有价格的项目保留未知，不以零替代。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="process-section section-space" id="process" aria-labelledby="process-title">
+      <div class="page-grid">
+        <div class="section-marker reveal"><span>03</span><span>结构与流程</span></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">A CLEAR SEQUENCE</p>
+          <h2 id="process-title">先理解结构，<br>再完成表达。</h2>
+        </div>
+        <p class="section-aside reveal">从配列出发，把复杂的零件关系转化为四个可回溯的步骤。</p>
+
+        <figure class="structure-figure reveal">
+          <div class="image-frame">
+            <img src="./assets/structure.webp" alt="KEYLAB 键盘外壳、定位板、PCB 与键帽的分层结构概念图" width="1440" height="810" loading="lazy" decoding="async">
+            <span class="image-caption-tag">结构示意 / 概念渲染</span>
+          </div>
+          <figcaption><span>EXPLODED VIEW</span><span>零件关系以实际项目模板为准</span></figcaption>
+        </figure>
+
+        <ol class="process-list">
+          <li class="process-step reveal">
+            <span class="step-number">01</span>
+            <h3>选择配列</h3>
+            <p>从 60%、75%、TKL 或全尺寸演示模板开始，建立明确的尺寸与键位基础。</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-number">02</span>
+            <h3>搭配零件</h3>
+            <p>选择外壳、键帽与配色，在对应安装槽位中查看每个零件的外观效果。</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-number">03</span>
+            <h3>检查调整</h3>
+            <p>阅读兼容状态与提示，继续比较、替换和调整，不让未知信息悄然通过。</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-number">04</span>
+            <h3>保存方案</h3>
+            <p>确认配置清单，将当前方案保存在本地，方便之后继续完善。</p>
+          </li>
+        </ol>
+
+        <figure class="detail-figure reveal">
+          <img src="./assets/detail.webp" alt="键帽边缘与键盘外壳材质细节概念图" width="1440" height="810" loading="lazy" decoding="async">
+          <figcaption><span>DETAIL STUDY</span><span>细节概念图 / 非真实商品</span></figcaption>
+        </figure>
+        <div class="detail-statement reveal">
+          <span class="black-square" aria-hidden="true"></span>
+          <p>外观是入口，<br>清晰的选择才是目的。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section section-space" id="project" aria-labelledby="project-title">
+      <div class="page-grid">
+        <div class="section-marker reveal"><span>04</span><span>项目方向</span></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT COMES NEXT</p>
+          <h2 id="project-title">从一把键盘，<br>走向完整的桌面。</h2>
+        </div>
+        <div class="project-intro reveal">
+          <p class="lead">键盘外观 DIY 是起点。更多外设与社区能力将作为项目方向逐步推进，而非当前已全部上线的功能。</p>
+        </div>
+
+        <div class="direction-list">
+          <article class="direction-item reveal">
+            <p class="direction-label">DIRECTION / 01</p>
+            <h3>外设搭配</h3>
+            <p>在键盘之外，逐步加入鼠标与耳机搭配，用统一的方案视角组织桌面外设。</p>
+            <span class="direction-status">规划中 · 逐步推进</span>
+          </article>
+          <article class="direction-item reveal">
+            <p class="direction-label">DIRECTION / 02</p>
+            <h3>选手方案</h3>
+            <p>整理具有可靠来源与核验时间的职业选手设备方案，让参考信息更有依据。</p>
+            <span class="direction-status">规划中 · 逐步推进</span>
+          </article>
+          <article class="direction-item reveal">
+            <p class="direction-label">DIRECTION / 03</p>
+            <h3>图文社区</h3>
+            <p>围绕方案与灵感建立图文分享、收藏和讨论空间，让每种桌面表达都能被看见。</p>
+            <span class="direction-status">规划中 · 逐步推进</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="github-cta" aria-labelledby="github-cta-title">
+      <div class="page-grid">
+        <p class="eyebrow reveal">OPEN PROJECT / GITHUB</p>
+        <h2 id="github-cta-title" class="reveal">让想法有形。<br>让构建开放。</h2>
+        <div class="cta-action reveal">
+          <a class="cta-link" href="https://github.com/trbem/KEYLAB" target="_blank" rel="noopener noreferrer">
+            <span>访问 KEYLAB GitHub</span>
+            <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" focusable="false"><path d="M7 25 25 7M7 7h18v18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span class="sr-only">（在新标签页打开）</span>
+          </a>
+          <p>查看项目代码、进展与公开说明。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-grid">
+      <a class="wordmark footer-wordmark" href="#top" aria-label="KEYLAB，返回页首">KEYLAB<span class="wordmark-dot" aria-hidden="true"></span></a>
+      <p class="footer-statement">你的键盘，由你定义。</p>
+      <div class="footer-note">
+        <p><strong>演示数据声明</strong></p>
+        <p>本页面为项目宣传与概念展示，不呈现真实商品价格、库存或交易信息。三维视频与图片均为概念渲染，非真实商品；相关能力以项目实际版本为准。</p>
+      </div>
+      <div class="footer-bottom">
+        <span>KEYLAB / INDEPENDENT PROJECT</span>
+        <a href="#design">返回设计介绍 <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript-note">当前未启用 JavaScript：展示首屏概念图，全部项目介绍仍可阅读。启用 JavaScript 后可使用视频轮播。</p>
+  </noscript>
+</body>
+</html>
